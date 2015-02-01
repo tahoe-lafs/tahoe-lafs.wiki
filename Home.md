@@ -7,7 +7,7 @@ actual release 1.10 is about 2 years old
 
 actual development seems quite active but with no officiel release
 
-wht would you recommend to use ?
+what would you recommend to use ?
 
 
 * 2 years old 1.10 release ?
