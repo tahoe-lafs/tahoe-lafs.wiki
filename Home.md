@@ -1,1 +1,1 @@
-This wiki is not used; please see https://tahoe-lafs.org/trac/Tahoe-LAFS/wiki .
+This wiki is not used; please see https://tahoe-lafs.org/trac/tahoe-lafs/wiki .
